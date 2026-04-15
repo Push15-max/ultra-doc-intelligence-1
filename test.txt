@@ -1,0 +1,1 @@
+Shipment ID: 12345. Shipper: ACME Corp. Consignee: Globex. Carrier: Speedy. Rate: 500 USD.
